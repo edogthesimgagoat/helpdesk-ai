@@ -1,0 +1,91 @@
+request,category
+"My desktop computer freezes whenever I open several browser tabs at once.",Technology
+"My laptop takes nearly ten minutes to start up.",Technology
+"My computer shuts down unexpectedly while I am working.",Technology
+"My keyboard randomly stops responding until I restart my computer.",Technology
+"My monitor flickers whenever I move a window across the screen.",Technology
+"My computer has been running unusually slowly since yesterday.",Technology
+"My laptop fan runs loudly even when I am not using many applications.",Technology
+"My printer will not print documents sent from my computer.",Technology
+"My computer crashes whenever I try to open a video editing program.",Technology
+"My desktop keeps restarting without warning.",Technology
+"My laptop screen becomes unresponsive after a few minutes of use.",Technology
+"My computer is taking too long to load files from my desktop.",Technology
+"My computer displays an error message whenever I launch a certain application.",Technology
+"My mouse cursor freezes randomly while I am working.",Technology
+"My laptop overheats and slows down during normal use.",Technology
+"My computer will not recognize my external monitor.",Technology
+"My desktop applications keep crashing when I try to multitask.",Technology
+"My laptop is extremely slow when loading websites.",Technology
+"My computer displays a blue error screen during startup.",Technology
+"My USB drive is not being detected by my computer.",Technology
+"My laptop freezes when I try to download large files.",Technology
+"My desktop computer has stopped responding to keyboard shortcuts.",Technology
+"My computer takes a long time to shut down.",Technology
+"My screen resolution suddenly changed and everything looks blurry.",Technology
+"My laptop keeps disconnecting from its docking station.",Technology
+"My computer cannot open files that worked yesterday.",Technology
+"My desktop is lagging whenever I run a software update.",Technology
+"My laptop screen goes black randomly while I am working.",Technology
+"My computer keeps displaying low storage warnings.",Technology
+"My applications take several minutes to respond after opening.",Technology
+"I was charged twice for the same monthly subscription.",Billing
+"My invoice includes a service I never requested.",Billing
+"I would like a refund for a payment that was processed incorrectly.",Billing
+"My monthly subscription price increased without an explanation.",Billing
+"I cannot find the invoice for my latest payment.",Billing
+"My payment was declined, but money still appears to have been deducted.",Billing
+"I was charged for a subscription after canceling it.",Billing
+"My invoice shows an incorrect amount for this billing period.",Billing
+"I need clarification about a fee listed on my recent bill.",Billing
+"My refund request has been pending for several weeks.",Billing
+"I received a charge for a service that I did not use.",Billing
+"My payment receipt shows a different amount than I expected.",Billing
+"I accidentally paid the same invoice twice and need assistance.",Billing
+"My billing statement includes an unexpected renewal fee.",Billing
+"I need to change the billing frequency on my subscription.",Billing
+"My invoice total does not match the pricing listed on the website.",Billing
+"I was charged for an extra month after my plan expired.",Billing
+"My refund was approved, but I have not received the credit yet.",Billing
+"I need a copy of an older invoice for recordkeeping.",Billing
+"My account was billed for the wrong subscription plan.",Billing
+"I received a payment confirmation for a charge I do not recognize.",Billing
+"The tax amount on my invoice appears to be incorrect.",Billing
+"I would like to dispute an additional fee on my bill.",Billing
+"My subscription renewal payment was processed twice this morning.",Billing
+"I was billed even though my trial period was supposed to be free.",Billing
+"My invoice is missing the discount that was applied when I signed up.",Billing
+"I need help understanding the balance remaining on my bill.",Billing
+"My refund confirmation does not show the amount I was expecting.",Billing
+"I cannot complete my payment because the billing page keeps rejecting it.",Billing
+"I was charged the full price instead of the promotional rate.",Billing
+"I forgot my password and cannot sign into my account.",Account Access
+"My account login keeps saying that my credentials are incorrect.",Account Access
+"I need help resetting my forgotten password.",Account Access
+"I cannot access my account because I no longer remember my username.",Account Access
+"My account recovery link has expired before I could use it.",Account Access
+"I am locked out of my account after several unsuccessful login attempts.",Account Access
+"I cannot sign in because my verification code is not arriving.",Account Access
+"I need to update my password but cannot access the reset page.",Account Access
+"My account recovery process keeps returning me to the login screen.",Account Access
+"I cannot remember which email address I used to create my account.",Account Access
+"My sign-in attempt keeps failing even though I recently changed my password.",Account Access
+"I need assistance recovering access to my account.",Account Access
+"The password reset email never arrives in my inbox.",Account Access
+"My account is temporarily locked and I cannot log in.",Account Access
+"I am unable to complete the identity verification step during sign-in.",Account Access
+"My login session expires before I can finish signing in.",Account Access
+"I accidentally changed my password and cannot remember the new one.",Account Access
+"I cannot sign into my account using the password manager's saved credentials.",Account Access
+"The account recovery page does not recognize my recovery information.",Account Access
+"I keep getting redirected to the login page after entering my password.",Account Access
+"I need to recover an account that I have not accessed in several months.",Account Access
+"My sign-in verification code keeps being rejected.",Account Access
+"I cannot log in because the account recovery process is not working.",Account Access
+"My password reset request does not produce a working reset link.",Account Access
+"I am unable to sign in from a new device.",Account Access
+"My account login is blocked after I tried to recover my password.",Account Access
+"I cannot access my account because I forgot my security answers.",Account Access
+"The login page says my account does not exist, but I previously used it.",Account Access
+"I need help restoring access after forgetting my login credentials.",Account Access
+"My account recovery request was submitted, but I cannot finish the process.",Account Access
